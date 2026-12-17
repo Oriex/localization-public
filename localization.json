@@ -1,1 +1,10 @@
-{}
+{
+  "ARTICLE-001": {
+    "current": 0,
+    "target": 100
+  },
+  "ARTICLE-002": {
+    "current": 0,
+    "target": 150
+  }
+}
